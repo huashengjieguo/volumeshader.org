@@ -1,3 +1,10 @@
+<div align="center">
+
+[en](README.md) | [中文](zh_README.md)
+
+</div>
+
+
 # Getting Started
 
 1. Visit [volumeshader.org](https://volumeshader.org)
